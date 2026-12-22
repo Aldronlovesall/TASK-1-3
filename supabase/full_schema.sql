@@ -1,0 +1,9 @@
+-- ============================================================================
+-- SAFU Database Schema (Consolidated)
+-- ============================================================================
+-- The single authoritative, idempotent, UTF-8 (no BOM) schema now lives in:
+--   supabase/safu_complete_schema.sql
+--
+-- Run `supabase/safu_complete_schema.sql` directly in the Supabase SQL Editor
+-- for project ref `myqpebeqjqglxslvhwdn` (or via `supabase db push`).
+-- ============================================================================
